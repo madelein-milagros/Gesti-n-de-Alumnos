@@ -37,20 +37,21 @@ Aplicación móvil desarrollada en **Flutter** que permite gestionar alumnos a t
 ---
 
 ## 📂 Estructura del proyecto
+
+```
 flutter_application_1/
 └── lib/
-├── main.dart                          # Punto de entrada y rutas
-├── colors/
-│   └── app_colors.dart                # Paleta centralizada
-└── screens/
-├── login_screen.dart              # Pantalla de inicio de sesión
-├── menu_screen.dart               # Menú principal
-├── perfil_screen.dart             # Perfil del usuario
-├── registrar_alumno_screen.dart   # Formulario de registro
-├── listar_alumnos_screen.dart     # Lista de alumnos (ListView)
-└── preguntas_frecuentes_screen.dart # FAQs (ExpansionTile)
-
----
+    ├── main.dart                          # Punto de entrada y rutas
+    ├── colors/
+    │   └── app_colors.dart                # Paleta centralizada
+    └── screens/
+        ├── login_screen.dart              # Pantalla de inicio de sesión
+        ├── menu_screen.dart               # Menú principal
+        ├── perfil_screen.dart             # Perfil del usuario
+        ├── registrar_alumno_screen.dart   # Formulario de registro
+        ├── listar_alumnos_screen.dart     # Lista de alumnos (ListView)
+        └── preguntas_frecuentes_screen.dart # FAQs (ExpansionTile)
+```
 
 ## 🚀 Instalación y ejecución
 
@@ -72,7 +73,7 @@ flutter doctor
 ### 2. Clonar el repositorio
 
 ```bash
-git clone https://github.com/TU-USUARIO/flutter_application_1.git
+git clone https://github.com/madelein-milagros/Gesti-n-de-Alumnos
 cd flutter_application_1
 ```
 
@@ -95,14 +96,17 @@ También puedes ejecutarlo desde tu IDE presionando el botón **Run** ▶️.
 ---
 
 ## 📱 Flujo de navegación
-[Login] ──INGRESAR──▶ [Menú Principal]
-│
-├──▶ [Perfil]
-├──▶ [Registrar Alumno]
-├──▶ [Listar Alumnos]
-├──▶ [Preguntas Frecuentes]
-└──▶ [Cerrar Sesión] ──▶ [Login]
----
+
+```mermaid
+graph TD
+    A[Login] -->|INGRESAR| B[Menú Principal]
+    B --> C[Perfil]
+    B --> D[Registrar Alumno]
+    B --> E[Listar Alumnos]
+    B --> F[Preguntas Frecuentes]
+    B --> G[Cerrar Sesión]
+    G --> A
+```
 
 ## 🧠 Conceptos clave aplicados
 
